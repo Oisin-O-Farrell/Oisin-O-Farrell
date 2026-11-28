@@ -1,7 +1,7 @@
 
 # Osh
 
-I primarily focus on backend software and embedded software development.
+I primarily focus on backend software and embedded software development. Currently working less on personal projects and allocating more time to potential companies.
 
 Faber Est Suae Quisque Fortunae
 
