@@ -3,7 +3,7 @@
 
 I primarily focus on backend software and embedded software development. Currently working less on personal projects and allocating more time to potential companies.
 
-Faber Est Suae Quisque Fortunae
+The space shuttle program was pretty cool.
 
 ## Skills
 [![My Skills](https://skillicons.dev/icons?i=java,html,css,js,github,git,react,aws,firebase,nodejs,postgres,tailwind,vscode,vite&perline=9)](https://skillicons.dev)
